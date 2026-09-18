@@ -5,7 +5,6 @@ import numpy as np
 import math
 import random
 import matplotlib.pyplot as plt
-
 # Definición de funciones
 
 def ackley(x, y):
